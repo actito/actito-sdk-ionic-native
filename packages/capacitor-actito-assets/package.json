@@ -54,10 +54,10 @@
     "capacitor-actito": "5.3.0"
   },
   "devDependencies": {
-    "@capacitor/android": "^8.0.0",
-    "@capacitor/core": "^8.0.0",
+    "@capacitor/android": "~8.5.3",
+    "@capacitor/core": "~8.5.3",
     "@capacitor/docgen": "^0.3.1",
-    "@capacitor/ios": "^8.0.0",
+    "@capacitor/ios": "~8.5.3",
     "capacitor-actito": "5.3.0",
     "rimraf": "^6.1.2",
     "rollup": "^2.79.2",
