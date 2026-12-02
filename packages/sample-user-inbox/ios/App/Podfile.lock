@@ -9,7 +9,7 @@ PODS:
   - Actito/ActitoUserInboxKit (5.3.0):
     - Actito/ActitoUtilitiesKit
   - Actito/ActitoUtilitiesKit (5.3.0)
-  - Capacitor (6.2.1):
+  - Capacitor (8.5.3):
     - CapacitorCordova
   - CapacitorActito (5.3.0):
     - Actito/ActitoKit (= 5.3.0)
@@ -29,16 +29,16 @@ PODS:
     - Actito/ActitoKit (= 5.3.0)
     - Actito/ActitoUserInboxKit (= 5.3.0)
     - Capacitor
-  - CapacitorApp (6.0.3):
+  - CapacitorApp (8.1.2):
     - Capacitor
-  - CapacitorBrowser (6.0.6):
+  - CapacitorBrowser (8.0.5):
     - Capacitor
-  - CapacitorCordova (6.2.1)
-  - CapacitorHaptics (6.0.3):
+  - CapacitorCordova (8.5.3)
+  - CapacitorHaptics (8.0.2):
     - Capacitor
-  - CapacitorKeyboard (6.0.4):
+  - CapacitorKeyboard (8.0.6):
     - Capacitor
-  - CapacitorStatusBar (6.0.3):
+  - CapacitorStatusBar (8.0.4):
     - Capacitor
 
 DEPENDENCIES:
@@ -85,17 +85,17 @@ EXTERNAL SOURCES:
 
 SPEC CHECKSUMS:
   Actito: 8b3e00b451fc0f092b3d3bd1248902715d723978
-  Capacitor: c95400d761e376be9da6be5a05f226c0e865cebf
+  Capacitor: 2f67eaeb8ed79909cd35b5e7439a5c2a9ca58e0f
   CapacitorActito: 74f261b417d2a37d866ef72a3d576237259a9a25
   CapacitorActitoPush: 0b2b476aa25e89bbdbb84354b765aed68478ede3
   CapacitorActitoPushUi: eb12899b7c4bb0f18707ce1716464796598b7022
   CapacitorActitoUserInbox: 74bbf3f4a93547922594918112ecd3d8575f059c
-  CapacitorApp: a19ccb4f5f32d2534be5c6f524d5a9b614a1e8a7
-  CapacitorBrowser: 825163a1d6adce944ac7b9e3cab101146b5a9df8
-  CapacitorCordova: 8d93e14982f440181be7304aa9559ca631d77fff
-  CapacitorHaptics: 40f83026feeee9cfe36e89e9c98a3baaaf20c450
-  CapacitorKeyboard: e8cd50fd5cbdd023a5947a5c0f5cca6e5aa5a253
-  CapacitorStatusBar: 149cde8f1328ec3aa6cbdd872a55137ae3f98b16
+  CapacitorApp: 7b7e43debe505bc61beedb83796aa1368c86078b
+  CapacitorBrowser: f94f92654e92a97981bf346b3681af76527dace0
+  CapacitorCordova: 0b7326439c7a09fc5d20eced5e0dab986327a493
+  CapacitorHaptics: 296f771ecd89c7a1bd92a7b6826a7d268e2e70f5
+  CapacitorKeyboard: f9e85e685082e9f63404de15db4a4291448b0912
+  CapacitorStatusBar: ff844df1f126da6c4fbc4028272425fa3a91e7e3
 
 PODFILE CHECKSUM: 80ac8cc6ac1d7eebddb6183cabf6961fbd6ebfb6
 
