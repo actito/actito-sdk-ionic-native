@@ -28,8 +28,6 @@ public class ActitoPushPlugin: CAPPlugin, CAPBridgedPlugin {
 
     @MainActor
     public override func load() {
-        // With the UIScene lifecycle this plugin loads after launch, when Actito has already configured itself.
-        // Otherwise wait for launch to finish, which is when Actito configures itself.
         if Actito.shared.isConfigured {
             updateLoggerConfiguration()
         } else {
