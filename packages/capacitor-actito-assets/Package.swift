@@ -3,22 +3,21 @@ import PackageDescription
 
 let package = Package(
     name: "CapacitorActitoAssets",
-    platforms: [.iOS(.v15)],
+    platforms: [.iOS(.v16)],
     products: [
         .library(
             name: "CapacitorActitoAssets",
             targets: ["ActitoAssetsPlugin"])
     ],
     dependencies: [
-        .package(url: "https://github.com/ionic-team/capacitor-swift-pm.git", "7.0.0"..<"9.0.0"),
+        .package(url: "https://github.com/ionic-team/capacitor.git", from: "9.0.0"),
         .package(url: "https://github.com/Actito/actito-sdk-ios.git", from: "5.3.0"),
     ],
     targets: [
         .target(
             name: "ActitoAssetsPlugin",
             dependencies: [
-                .product(name: "Capacitor", package: "capacitor-swift-pm"),
-                .product(name: "Cordova", package: "capacitor-swift-pm"),
+                .product(name: "Capacitor", package: "capacitor"),
                 .product(name: "ActitoKit", package: "actito-sdk-ios"),
                 .product(name: "ActitoAssetsKit", package: "actito-sdk-ios"),
             ],
