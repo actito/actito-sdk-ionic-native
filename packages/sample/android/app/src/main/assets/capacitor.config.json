@@ -4,8 +4,5 @@
 	"webDir": "build",
 	"ios": {
 		"handleApplicationNotifications": false
-	},
-	"android": {
-		"adjustMarginsForEdgeToEdge": "force"
 	}
 }
