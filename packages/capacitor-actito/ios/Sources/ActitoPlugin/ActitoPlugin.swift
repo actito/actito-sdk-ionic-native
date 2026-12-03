@@ -38,7 +38,13 @@ public class ActitoPlugin: CAPPlugin, CAPBridgedPlugin {
 
     @MainActor
     public override func load() {
-        addApplicationLaunchListener()
+        // With the UIScene lifecycle this plugin loads after launch, when Actito has already configured itself.
+        // Otherwise wait for launch to finish, which is when Actito configures itself.
+        if Actito.shared.isConfigured {
+            updateLoggerConfiguration()
+        } else {
+            addApplicationLaunchListener()
+        }
 
         EventBroker.instance.setup { self.notifyListeners($0, data: $1, retainUntilConsumed: $2) }
         Actito.shared.delegate = self
@@ -573,6 +579,11 @@ extension ActitoPlugin {
     @objc private func didFinishLaunching() {
         removeApplicationLaunchListener()
 
+        updateLoggerConfiguration()
+    }
+
+    @MainActor
+    private func updateLoggerConfiguration() {
         logger.hasDebugLoggingEnabled = Actito.shared.options?.debugLoggingEnabled ?? false
     }
 }
