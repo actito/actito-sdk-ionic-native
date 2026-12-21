@@ -39,7 +39,7 @@ android {
             jvmTarget = JvmTarget.JVM_11
             freeCompilerArgs.addAll(
                 "-Xexplicit-api=strict",
-                "-Xopt-in=com.actito.InternalActitoApi"
+                "-opt-in=com.actito.InternalActitoApi"
             )
         }
     }
