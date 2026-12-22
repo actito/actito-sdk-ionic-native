@@ -1,5 +1,24 @@
 # CHANGELOG
 
+## Upcoming release
+
+- Update to Capacitor 9
+- Bump iOS minimum deployment target to iOS 16
+- Bump Android `minSdkVersion` to 26
+
+**Important notice:** The `ios.handleApplicationNotifications` flag is required to be set to `false` for Actito to present notifications.
+Capacitor's notification router, enabled by default, becomes the `UNUserNotificationCenter` delegate otherwise.
+Set it in your `capacitor.config.ts` (or the equivalent in `capacitor.config.json`):
+
+```ts
+const config: CapacitorConfig = {
+  // ...
+  ios: {
+    handleApplicationNotifications: false,
+  },
+};
+```
+
 ## 5.3.0
 
 - Bump minimum deployment target to iOS 15 for XCode 27 compatibility

@@ -2,15 +2,15 @@
 # yarn lockfile v1
 
 
-"@capacitor/android@^8.0.0":
-  version "8.0.0"
-  resolved "https://registry.yarnpkg.com/@capacitor/android/-/android-8.0.0.tgz#8cd63ed432460c70db0770dccd9234700152f31a"
-  integrity sha512-FrBSvVAC5JuLaYHNyDnwQny0/SYnP+xDQbc/KA4wInmRkMXLDv22fkx9aBJIDrxjuUVd+jsRih4SAt8FgMEzCw==
+"@capacitor/android@~9.0.0":
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/android/-/android-9.0.0.tgz#7faa3f5586ca5dd0d8ae8e3616515828c02db993"
+  integrity sha512-Utw6UPfVUytTRgcaN7ijBci8YJGLqQnzpvfYIvmSwjm/3h4i9AHoUNlae+rlCoDbgXfVTYpoCkH9Z+hthLZDmQ==
 
-"@capacitor/core@^8.0.0":
-  version "8.0.0"
-  resolved "https://registry.yarnpkg.com/@capacitor/core/-/core-8.0.0.tgz#8418bd04c759aeb6dc951291a3a8f2521823dfe7"
-  integrity sha512-250HTVd/W/KdMygoqaedisvNbHbpbQTN2Hy/8ZYGm1nAqE0Fx7sGss4l0nDg33STxEdDhtVRoL2fIaaiukKseA==
+"@capacitor/core@~9.0.0":
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/core/-/core-9.0.0.tgz#4999fc2f486c98350c065594e772d23d8c6b9a90"
+  integrity sha512-LbXWyB/KpqpKUxabIkhEK7KRjkNXaX8IBwm5zQyCpDbL2FAS6XNGmfyoSl+X6Mg4+z5XUYJXWYO3GAVx5QZRMQ==
   dependencies:
     tslib "^2.1.0"
 
@@ -24,10 +24,10 @@
     minimist "^1.2.8"
     typescript "~4.2.4"
 
-"@capacitor/ios@^8.0.0":
-  version "8.0.0"
-  resolved "https://registry.yarnpkg.com/@capacitor/ios/-/ios-8.0.0.tgz#4a3d242693a08573742f0eddc1ba967b46f5a62b"
-  integrity sha512-gwSn6X4uHYNHlM8zZmVmM1zjEhexxbHpPSSnH1DZkp8o3zdK/RmH8tmDma+3zPZrhhTSrMC7sT24dKTOvV8www==
+"@capacitor/ios@~9.0.0":
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/ios/-/ios-9.0.0.tgz#00baf109cf3c5c009602d2e7c2c95743ce8db185"
+  integrity sha512-7gpian5iCiUzWNDFbPDEr9Du7cyvgwLR1+bG2gbaow0hyscW1Smg0gihtFtyf4L2ojLy69+1wrgIJYa9RPzQ3Q==
 
 "@isaacs/balanced-match@^4.0.1":
   version "4.0.1"

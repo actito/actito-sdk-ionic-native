@@ -2,8 +2,8 @@
 	"appId": "com.actito.sample.app",
 	"appName": "sample",
 	"webDir": "build",
-	"android": {
-		"adjustMarginsForEdgeToEdge": "force"
+	"ios": {
+		"handleApplicationNotifications": false
 	},
 	"packageClassList": [
 		"AppPlugin",

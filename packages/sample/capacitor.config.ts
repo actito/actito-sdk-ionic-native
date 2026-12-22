@@ -4,8 +4,8 @@ const config: CapacitorConfig = {
   appId: 'com.actito.sample.app',
   appName: 'sample',
   webDir: 'build',
-  android: {
-    adjustMarginsForEdgeToEdge: 'force',
+  ios: {
+    handleApplicationNotifications: false,
   },
 };
 

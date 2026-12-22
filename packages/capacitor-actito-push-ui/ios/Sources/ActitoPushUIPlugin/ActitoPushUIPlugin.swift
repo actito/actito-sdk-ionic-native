@@ -21,7 +21,11 @@ public class ActitoPushUIPlugin: CAPPlugin, CAPBridgedPlugin {
 
     @MainActor
     public override func load() {
-        addApplicationLaunchListener()
+        if Actito.shared.isConfigured {
+            updateLoggerConfiguration()
+        } else {
+            addApplicationLaunchListener()
+        }
 
         EventBroker.instance.setup { self.notifyListeners($0, data: $1) }
         Actito.shared.pushUI().delegate = self
@@ -238,6 +242,11 @@ extension ActitoPushUIPlugin {
     @objc private func didFinishLaunching() {
         removeApplicationLaunchListener()
 
+        updateLoggerConfiguration()
+    }
+
+    @MainActor
+    private func updateLoggerConfiguration() {
         logger.hasDebugLoggingEnabled = Actito.shared.options?.debugLoggingEnabled ?? false
     }
 }

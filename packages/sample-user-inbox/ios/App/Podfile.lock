@@ -9,8 +9,7 @@ PODS:
   - Actito/ActitoUserInboxKit (5.3.0):
     - Actito/ActitoUtilitiesKit
   - Actito/ActitoUtilitiesKit (5.3.0)
-  - Capacitor (6.2.1):
-    - CapacitorCordova
+  - Capacitor (9.0.0)
   - CapacitorActito (5.3.0):
     - Actito/ActitoKit (= 5.3.0)
     - Actito/ActitoUtilitiesKit (= 5.3.0)
@@ -29,16 +28,15 @@ PODS:
     - Actito/ActitoKit (= 5.3.0)
     - Actito/ActitoUserInboxKit (= 5.3.0)
     - Capacitor
-  - CapacitorApp (6.0.3):
+  - CapacitorApp (9.0.2):
     - Capacitor
-  - CapacitorBrowser (6.0.6):
+  - CapacitorBrowser (9.0.2):
     - Capacitor
-  - CapacitorCordova (6.2.1)
-  - CapacitorHaptics (6.0.3):
+  - CapacitorHaptics (9.0.0):
     - Capacitor
-  - CapacitorKeyboard (6.0.4):
+  - CapacitorKeyboard (9.0.0):
     - Capacitor
-  - CapacitorStatusBar (6.0.3):
+  - CapacitorStatusBar (9.0.2):
     - Capacitor
 
 DEPENDENCIES:
@@ -50,7 +48,6 @@ DEPENDENCIES:
   - CapacitorActitoUserInbox (from `../../../capacitor-actito-user-inbox`)
   - "CapacitorApp (from `../../node_modules/@capacitor/app`)"
   - "CapacitorBrowser (from `../../node_modules/@capacitor/browser`)"
-  - "CapacitorCordova (from `../../node_modules/@capacitor/ios`)"
   - "CapacitorHaptics (from `../../node_modules/@capacitor/haptics`)"
   - "CapacitorKeyboard (from `../../node_modules/@capacitor/keyboard`)"
   - "CapacitorStatusBar (from `../../node_modules/@capacitor/status-bar`)"
@@ -74,8 +71,6 @@ EXTERNAL SOURCES:
     :path: "../../node_modules/@capacitor/app"
   CapacitorBrowser:
     :path: "../../node_modules/@capacitor/browser"
-  CapacitorCordova:
-    :path: "../../node_modules/@capacitor/ios"
   CapacitorHaptics:
     :path: "../../node_modules/@capacitor/haptics"
   CapacitorKeyboard:
@@ -85,18 +80,17 @@ EXTERNAL SOURCES:
 
 SPEC CHECKSUMS:
   Actito: 8b3e00b451fc0f092b3d3bd1248902715d723978
-  Capacitor: c95400d761e376be9da6be5a05f226c0e865cebf
-  CapacitorActito: 74f261b417d2a37d866ef72a3d576237259a9a25
-  CapacitorActitoPush: 0b2b476aa25e89bbdbb84354b765aed68478ede3
-  CapacitorActitoPushUi: eb12899b7c4bb0f18707ce1716464796598b7022
-  CapacitorActitoUserInbox: 74bbf3f4a93547922594918112ecd3d8575f059c
-  CapacitorApp: a19ccb4f5f32d2534be5c6f524d5a9b614a1e8a7
-  CapacitorBrowser: 825163a1d6adce944ac7b9e3cab101146b5a9df8
-  CapacitorCordova: 8d93e14982f440181be7304aa9559ca631d77fff
-  CapacitorHaptics: 40f83026feeee9cfe36e89e9c98a3baaaf20c450
-  CapacitorKeyboard: e8cd50fd5cbdd023a5947a5c0f5cca6e5aa5a253
-  CapacitorStatusBar: 149cde8f1328ec3aa6cbdd872a55137ae3f98b16
+  Capacitor: 88101181d0a7c34bde39482f1a2b4f1e322c2658
+  CapacitorActito: f27f05e2a7a4c9a750f2bb33f936d270e7646cf0
+  CapacitorActitoPush: 5bee5db43390d4cb5b05b5eddf7f4979bcd99e5d
+  CapacitorActitoPushUi: 21c1838f4a11d06273b44683bfd90d44335a2ed4
+  CapacitorActitoUserInbox: e16269e1bf9b4cc35d4e7e0a818eb4af34f1c397
+  CapacitorApp: 7a7b06d9bb54e629b82bc00257dc4ff129c6763e
+  CapacitorBrowser: 1349ea902f98fc1ed9caef8da1504d33f2474eb0
+  CapacitorHaptics: 180b7d3726681c916015a89d56ea460f03d4d6d5
+  CapacitorKeyboard: e83f70475eba1ad40d04ea1bc91789a844058d76
+  CapacitorStatusBar: d5438de431bd3b98883d4a465f28c44b801c83f4
 
-PODFILE CHECKSUM: 80ac8cc6ac1d7eebddb6183cabf6961fbd6ebfb6
+PODFILE CHECKSUM: 73d2972f89bc95f5ff0cf4dd0ab930a8e86696ac
 
 COCOAPODS: 1.16.2

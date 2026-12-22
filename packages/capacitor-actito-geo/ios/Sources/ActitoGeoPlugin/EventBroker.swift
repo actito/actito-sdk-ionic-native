@@ -15,7 +15,7 @@ internal class EventBroker {
         self.notifyListenersFunction = notifyListenersFunction
 
         if !queue.isEmpty {
-            logger.debug("Processing event queue with ${eventQueue.size} items.")
+            logger.debug("Processing event queue with \(queue.count) items.")
             queue.forEach { dispatchEvent($0.name, data: $0.data)}
             queue.removeAll()
         }
